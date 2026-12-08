@@ -27,7 +27,7 @@ function Login() {
             }
 
             const response = await
-                fetch('http://localhost:8080/api/login', { //fetch post user endpoint
+                fetch('/api/login', { //fetch post user endpoint
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json'
@@ -96,7 +96,7 @@ function Login() {
                     <button className={"google-button"}
                     onClick={() => {
                         window.location.href =
-                            "http://localhost:8080/oauth2/authorization/google?action=login&prompt=select_account";
+                            "/oauth2/authorization/google?action=login&prompt=select_account";
                     }}
                     >
                         <img src="/googleIcon.svg" alt={"Google"} />

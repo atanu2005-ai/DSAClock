@@ -121,6 +121,7 @@
     </dependencies>
 
     <build>
+        <finalName>DSAClock</finalName>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>

@@ -42,7 +42,7 @@ function Profile() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-            "http://localhost:8080/api/users/me",
+            "/api/users/me",
             {
                 method: "PATCH",
                 headers: {
@@ -71,7 +71,7 @@ function Profile() {
 
         const token = localStorage.getItem('token');
         if (token) {
-            fetch('http://localhost:8080/api/users/me', {
+            fetch('/api/users/me', {
                 headers: {
                     'Authorization': `Bearer ${token}`
                 }
@@ -107,7 +107,7 @@ function Profile() {
 
 //state for user activity
     useEffect(() => {
-        fetch("http://localhost:8080/api/users/me/activity", {
+        fetch("/api/users/me/activity", {
             headers: {
                 Authorization: `Bearer ${localStorage.getItem("token")}`
             }

@@ -1,0 +1,12 @@
+# The frontend build needs only its source, package files, and Nginx config.
+.git
+.idea
+.vscode
+node_modules
+dist
+dist-ssr
+coverage
+.env
+.env.*
+*.local
+*.log

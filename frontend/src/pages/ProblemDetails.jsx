@@ -13,14 +13,14 @@ function ProblemDetails() {
     const [isAdding, setIsAdding] = useState(false);
 
     useEffect(() => {
-        fetch(`http://localhost:8080/api/problems/${problemId}`)
+        fetch(`/api/problems/${problemId}`)
             .then(response => response.json())
             .then(data => setProblem(data));
     }, [problemId]);
     console.log(problem?.problem_diff);
 
     useEffect(() => {
-        fetch(`http://localhost:8080/api/problems/${problemId}/details`)
+        fetch(`/api/problems/${problemId}/details`)
             .then(response => response.text())
             .then(data => setDescription(data));
     }, [problemId]);
@@ -31,7 +31,7 @@ function ProblemDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/api/problems/${problemId}/add`,
+                `/api/problems/${problemId}/add`,
                 {
                     method: "POST",
                     headers: {

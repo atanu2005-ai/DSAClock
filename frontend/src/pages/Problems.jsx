@@ -22,7 +22,7 @@ function Problems() {
         async function fetchProblems() {
             try {
                 const response = await fetch(
-                    "http://localhost:8080/api/problems",
+                    "/api/problems",
                     {
                         headers: savedToken
                             ? { Authorization: `Bearer ${savedToken}` }

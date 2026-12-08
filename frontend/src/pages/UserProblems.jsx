@@ -14,7 +14,7 @@ function UserProblems() {
 
         try {
             const response = await fetch(
-                "http://localhost:8080/api/users/me/problems",
+                "/api/users/me/problems",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`,
@@ -72,7 +72,7 @@ function UserProblems() {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/api/problems/${selectedProblem.problemId}/revise`,
+                `/api/problems/${selectedProblem.problemId}/revise`,
                 {
                     method: "PUT",
                     headers: {

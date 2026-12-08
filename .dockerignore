@@ -1,0 +1,15 @@
+# Keep local state, credentials, and generated files out of the root build context.
+.git
+.idea
+.vscode
+**/.env
+**/.env.*
+**/*.local
+**/node_modules
+**/dist
+**/dist-ssr
+**/build
+**/coverage
+target
+**/target
+*.log

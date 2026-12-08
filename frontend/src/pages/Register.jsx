@@ -30,7 +30,7 @@ function Register() {
         }
 
         const response = await
-            fetch('http://localhost:8080/api/users', { //fetch post user endpoint
+            fetch('/api/users', { //fetch post user endpoint
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
@@ -105,7 +105,7 @@ function Register() {
                     <button className={"google-button"}
                             onClick={() => {
                                 window.location.href =
-                                    "http://localhost:8080/oauth2/authorization/google?action=register";
+                                    "/oauth2/authorization/google?action=register";
                             }}
                     >
                         <img src="/googleIcon.svg" alt={"Google"} />

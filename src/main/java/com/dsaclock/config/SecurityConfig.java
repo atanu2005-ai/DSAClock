@@ -62,6 +62,8 @@ public class SecurityConfig {
             //PUBLIC ENDPOINTS
             auth.requestMatchers(HttpMethod.GET,("/api/problems/**")).permitAll();
 
+            auth.requestMatchers(HttpMethod.POST, "/api/import").permitAll();
+
             //OPTION GIVEN BY BROWSER
             auth.requestMatchers(HttpMethod.OPTIONS, ("/**")).permitAll();
 
@@ -112,7 +114,8 @@ public class SecurityConfig {
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
 
-        configuration.addAllowedOrigin("http://localhost:5173");
+        configuration.addAllowedOrigin("https://localhost:5173");
+        configuration.addAllowedOrigin("https://dsaclock.duckdns.org");
         configuration.addAllowedMethod("*");
         configuration.addAllowedHeader("*");
 
